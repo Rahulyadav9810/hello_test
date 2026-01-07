@@ -1,0 +1,9 @@
+# Get a number input from the user
+number = int(input("Enter a number: "))
+
+# Check if the number is even using the modulo operator (%)
+if number % 2 == 0:
+    print(f"The number {number} is Even")
+else:
+    print(f"The number {number} is Odd")
+
